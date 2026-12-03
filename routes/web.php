@@ -27,4 +27,4 @@ Route::middleware('role:administrator')->group(function () {
   Route::get('/gudang', [GudangController::class, 'index'])->name('gudang.index');
 });
 
-require __DIR__ . '/auth.php';
+// removed Breeze auth routes

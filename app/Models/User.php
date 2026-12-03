@@ -8,24 +8,24 @@ use Illuminate\Notifications\Notifiable;
 
 class User extends Authenticatable
 {
-  use HasFactory, Notifiable;
+    use HasFactory, Notifiable;
 
-  protected $fillable = [
-    'nama',
-    'role_id',
-    'username',
-    'password',
-  ];
-
-  public function role()
-  {
-    return $this->belongsTo(Role::class);
-  }
-
-  protected function casts(): array
-  {
-    return [
-      'password' => 'hashed',
+    protected $fillable = [
+        'nama',
+        'role_id',
+        'username',
+        'password',
     ];
-  }
+
+    public function role()
+    {
+        return $this->belongsTo(Role::class);
+    }
+
+    protected function casts(): array
+    {
+        return [
+            'password' => 'hashed',
+        ];
+    }
 }

@@ -12,7 +12,7 @@ return new class extends Migration
     public function up(): void
     {
         Schema::table('products', function (Blueprint $table) {
-          $table->foreignId('satuan_id')->after('category_id')->constrained()->restrictOnDelete();
+            $table->foreignId('satuan_id')->after('category_id')->constrained()->restrictOnDelete();
         });
     }
 
@@ -22,8 +22,8 @@ return new class extends Migration
     public function down(): void
     {
         Schema::table('products', function (Blueprint $table) {
-          $table->dropForeign(['satuan_id']);
-          $table->dropColumn('satuan_id');
+            $table->dropForeign(['satuan_id']);
+            $table->dropColumn('satuan_id');
         });
     }
 };

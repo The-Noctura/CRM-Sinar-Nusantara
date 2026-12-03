@@ -7,12 +7,12 @@ use Illuminate\Database\Eloquent\Model;
 
 class Gudang extends Model
 {
-  use HasFactory;
+    use HasFactory;
 
-  protected $fillable = [
-    'nama_gudang',
-    'alamat_gudang',
-    'penanggung_jawab',
-    'status'
-  ];
+    protected $fillable = [
+        'nama_gudang',
+        'alamat_gudang',
+        'penanggung_jawab',
+        'status',
+    ];
 }
